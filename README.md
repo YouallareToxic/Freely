@@ -1,5 +1,7 @@
 # Freely
 
+![Freely: AI companions that text first](docs/images/freely_cover.png)
+
 ![Public beta](https://img.shields.io/badge/status-public_beta-orange) ![Android](https://img.shields.io/badge/platform-Android-green) ![Free](https://img.shields.io/badge/price-free-blue)
 
 **Your AI. Your social world. Your freedom.**
@@ -9,6 +11,8 @@ Freely is a free, independently developed Android AI companion app inspired by o
 [**Download Android beta (APK)**](https://github.com/YouallareToxic/Freely/releases/latest) · [Report a bug](https://github.com/YouallareToxic/Freely/issues)
 
 > Freely is in public beta, not a finished product. Expect bugs, changing features and device compatibility issues. Feedback is welcome. The APK will appear on the Releases page once published.
+
+![Screenshots: texting, group chats, roleplay, profiles, the feed and premade characters](docs/images/freely_screenshots.png)
 
 ## Characters with lives of their own
 
@@ -25,7 +29,7 @@ Freely is a free, independently developed Android AI companion app inspired by o
 - Describe a character and generate their personality, hobbies and schedule. Regenerate for alternatives.
 - Generate entire fictional casts or original groups from a single idea.
 - Franchise characters use available fan-wiki artwork; original characters receive free AI-generated portraits.
-- Browse 35+ premade characters.
+- Browse 130+ premade characters, including 35 ready-made roleplay scenarios.
 - Import SillyTavern, RisuAI and Pygmalion character cards.
 - Share individual characters or complete character packs as files.
 
